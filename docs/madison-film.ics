@@ -8,32 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cinematheque-2812-0-1793318400@cinema.wisc.edu
-DTSTAMP:20261030T000000Z
-DTSTART:20261030T000000Z
-DTEND:20261030T014000Z
-SUMMARY:SOUL PATROL – J.M. Harper and Jesse Lewis in Person!
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:USA | 2026 | DCP| 100 mins.\n\nDirector: J.M. Harper\n\nAs a t
- eenager\, Ed Emanuel enlisted in the U.S. Army only to find himself in Vi
- etnam questioning what it meant to fight for freedom abroad while Black A
- mericans continued to struggle for equality at home. In Soul Patrol\, Ema
- nuel reunites the surviving members of Company F\, the Vietnam War’s fi
- rst all-Black Long Range Reconnaissance Patrol unit\, whose extraordinary
-  story is brought to life through intimate conversations\, personal archi
- ves\, and rare Super 8 footage. This vital historical document is also a 
- moving exploration of brotherhood\, identity\, and the enduring search fo
- r healing decades after the war. Immediately following this screening wil
- l be an in-person discussion with journalist/war correspondent Jesse Lewi
- s and Soul Patrol filmmaker J.M. Harper\, winner of the U.S. Documentary 
- Competition Directing Award at this year’s Sundance Film Festival. A co
- -presentation of the Cinematheque\, African-American Studies at UW-Madiso
- n\, and the Wisconsin Veterans Museum.\n\nhttps://cinema.wisc.edu/events/
- soul-patrol/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/soul-patrol/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinematheque-2515-0-1793404800@cinema.wisc.edu
 DTSTAMP:20261031T000000Z
 DTSTART:20261031T000000Z
