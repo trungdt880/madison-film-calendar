@@ -8,48 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cinematheque-2515-0-1793404800@cinema.wisc.edu
-DTSTAMP:20261031T000000Z
-DTSTART:20261031T000000Z
-DTEND:20261031T013500Z
-SUMMARY:THE HOLE
-LOCATION:UW Cinematheque\, 4075 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:Taiwan\, France | 1998 | 35mm | 95 min. | Mandarin with Englis
- h subtitles\n\nDirector: Tsai Ming-Liang\n\nCast: Yang Kuei-Mei\, Lee Kan
- g-Sheng\, Miao Tien\n\nIn The Hole\, unusual interactions between two res
- idents (Lee and Yang) of an apartment building in an apocalyptic\, virus-
- ridden Taipei become the foundation for a one-of-a-kind movie musical. Go
- odbye\, Dragon Inn filmmaker Tsai Ming-Liang’s work is often harsh and 
- excruciatingly sad. Yet amid the static long takes and palpable lonelines
- s\, Tsai always finds clever ways to complicate the grimness of his subje
- cts\, tinkering with genre and bone-dry humor. One of Tsai’s finest fil
- ms\, The Hole will screen on a brand new 35mm print courtesy of Big World
-  Pictures. (JM)\n\nhttps://cinema.wisc.edu/events/the-hole/\n\nSource: UW
-  Cinematheque
-URL:https://cinema.wisc.edu/events/the-hole/
-END:VEVENT
-BEGIN:VEVENT
-UID:cinematheque-2813-0-1793491200@cinema.wisc.edu
-DTSTAMP:20261101T000000Z
-DTSTART:20261101T000000Z
-DTEND:20261101T013700Z
-SUMMARY:CARRIE
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:USA | 1976 | 35mm | 97 min.\n\nDirector: Brian De Palma\n\nCas
- t: Sissy Spacek\, Piper Laurie\, John Travolta\n\nIn the ultra-stylish fi
- rst screen adaptation of Stephen King’s pop novel\, Spacek gives an Osc
- ar-nominated performance as the much-abused adolescent who uses her telek
- inetic powers to exact revenge on her tormentors. De Palma elevates teen-
- horror movies to operatic levels with an arsenal of visual tricks includi
- ng split-screen and slow-motion photography. A beautiful 35mm print from 
- the Wisconsin Center for Film & Theater Research\, will screen in honor o
- f Carrie’s 50th anniversary.\n\nhttps://cinema.wisc.edu/events/carrie/\
- n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/carrie/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinematheque-2814-0-1793926800@cinema.wisc.edu
 DTSTAMP:20261106T010000Z
 DTSTART:20261106T010000Z
