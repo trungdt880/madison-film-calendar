@@ -8,56 +8,101 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wud-5094-20261205T1830@union.wisc.edu
-DTSTAMP:20261206T003000Z
-DTSTART:20261206T003000Z
-DTEND:20261206T022300Z
-SUMMARY:Home Alone (1990) [Open Caption Screening]
+UID:wud-5138-20270122T2115@union.wisc.edu
+DTSTAMP:20270123T031500Z
+DTSTART:20270123T031500Z
+DTEND:20270123T052200Z
+SUMMARY:Alien (1979)
 LOCATION:The Marquee\, Union South
-DESCRIPTION:US | 103 min | PG | Dir. Chris Columbus\n \nWhen bratty 8-yea
- r-old Kevin McCallister acts out the night before a family trip to Paris\
- , his mother makes him sleep in the attic. After the McCallisters mistake
- nly leave for the airport without Kevin\, he awakens to an empty house an
- d assumes his wish to have no family has come true. But his excitement so
- urs when he realizes that two con men plan to rob the McCallister residen
- ce\, and that he alone must protect the family home.-Rotten Tomatoes\n\n
-  \n"Home Alone earns every laugh and with Hughes’ sweet screenplay\, l
- eaves enough heart to keep us coming back." - Alan French\n \nWatch the 
- trailer here:  https://www.youtube.com/watch?v=jEDaVHmw7r4 \n\n \n\n 
- \n For information on available assistive content for WUD Film screening
- s\, please visit the Assistive Movie Screenings in the Marquee Theater pa
- ge.  \nVisit our Informed Moviegoing Resources page for links to resour
- ces that explore film ratings and content alerts.\nThis event is intended
-  for UW-Madison students\, faculty\, staff\, Wisconsin Union members and 
- their guests. Anyone can become a Wisconsin Union member.\n\nhttps://unio
- n.wisc.edu/events-and-activities/event-calendar/event/wud-film-presents-h
- ome-alone-1990-open-caption-screening\n\nSource: WUD Film (The Marquee)
+DESCRIPTION:US/UK | 116 mins | R | Dir. Ridley Scott\n \n"In deep space\,
+  the crew of the commercial starship Nostromo is awakened from their cryo
+ -sleep capsules halfway through their journey home to investigate a distr
+ ess call from an alien vessel. The terror begins when the crew encounters
+  a nest of eggs inside the alien ship. An organism from inside an egg lea
+ ps out and attaches itself to one of the crew\, causing him to fall into 
+ a coma."         - Rotten Tomatoes\n \n"One of the great strengths o
+ f Alien is its pacing. It takes its time. It waits. It allows silences (t
+ he majestic opening shots are underscored by Jerry Goldsmith with scarcel
+ y audible\, far-off metallic chatterings)."\n- Roger Ebert (Chicago Sun-T
+ imes)\n \n \nFor information on available assistive content for WUD Fil
+ m screenings\, please visit the Assistive Movie Screenings in the Marquee
+  Theater page.  \nVisit our Informed Moviegoing Resources page for link
+ s to resources that explore film ratings and content alerts.\nThis event 
+ is intended for UW-Madison students\, faculty\, staff\, Wisconsin Union m
+ embers and their guests. Anyone can become a Wisconsin Union member.\n\nh
+ ttps://union.wisc.edu/events-and-activities/event-calendar/event/wud-film
+ -presents-alien-1979-0\n\nSource: WUD Film (The Marquee)
 URL:https://union.wisc.edu/events-and-activities/event-calendar/event/wud-
- film-presents-home-alone-1990-open-caption-screening
+ film-presents-alien-1979-0
 END:VEVENT
 BEGIN:VEVENT
-UID:wud-5095-20261205T2100@union.wisc.edu
-DTSTAMP:20261206T030000Z
-DTSTART:20261206T030000Z
-DTEND:20261206T044800Z
-SUMMARY:Fargo (1996) [Open Caption Screening]
+UID:wud-5139-20270123T1800@union.wisc.edu
+DTSTAMP:20270124T000000Z
+DTSTART:20270124T000000Z
+DTEND:20270124T021500Z
+SUMMARY:Blue Velvet (1986)
 LOCATION:The Marquee\, Union South
-DESCRIPTION:US | 98 Mins | R | Dir. Coen Brothers\n \n"A car salesman's i
- nept crime falls apart due to his and his henchmen's bungling and the per
- sistent police work of a dogged detective." -IMDB\n \n"Rotates its story
-  through satire\, comedy\, suspense and violence\, until it emerges as on
- e of the best films I've ever seen." -Roger Ebert of the Chicago Sun-Time
- s\n \n \nWatch the trailer here:  https://www.youtube.com/watch?v=ju75
- Sd4yAZw \n \n\n \n For information on available assistive content for
-  WUD Film screenings\, please visit the Assistive Movie Screenings in the
-  Marquee Theater page.  \nVisit our Informed Moviegoing Resources page 
- for links to resources that explore film ratings and content alerts.\nThi
- s event is intended for UW-Madison students\, faculty\, staff\, Wisconsin
-  Union members and their guests. Anyone can become a Wisconsin Union memb
- er.\n\nhttps://union.wisc.edu/events-and-activities/event-calendar/event/
- wud-film-presents-fargo-1996-open-caption-screening\n\nSource: WUD Film (
- The Marquee)
+DESCRIPTION:USA | 120 min | R | Dir. David Lynch\n \n"A young man finds a
+  severed human ear that is somehow connected to a mysterious lounge singe
+ r and a group of psychopathic criminals who have kidnapped her child." - 
+ IMDB\n \n"...where David Lynch becomes David Lynch." - Adam Kempenaar (F
+ ilmspotting)\n \n \nFor information on available assistive content for 
+ WUD Film screenings\, please visit the Assistive Movie Screenings in the 
+ Marquee Theater page.  \nVisit our Informed Moviegoing Resources page f
+ or links to resources that explore film ratings and content alerts.\nThis
+  event is intended for UW-Madison students\, faculty\, staff\, Wisconsin 
+ Union members and their guests. Anyone can become a Wisconsin Union membe
+ r.\n\nhttps://union.wisc.edu/events-and-activities/event-calendar/event/w
+ ud-film-presents-blue-velvet-1986\n\nSource: WUD Film (The Marquee)
 URL:https://union.wisc.edu/events-and-activities/event-calendar/event/wud-
- film-presents-fargo-1996-open-caption-screening
+ film-presents-blue-velvet-1986
+END:VEVENT
+BEGIN:VEVENT
+UID:wud-5140-20270129T1830@union.wisc.edu
+DTSTAMP:20270130T003000Z
+DTSTART:20270130T003000Z
+DTEND:20270130T025300Z
+SUMMARY:Princess Mononoke (1997) [SUBBED SCREENING]
+LOCATION:The Marquee\, Union South
+DESCRIPTION:Japan | 133 min | PG-13 | Dir. Hayao Miyazaki\n \n"After a de
+ adly curse forces him from home\, young warrior Ashitaka journeys west an
+ d is drawn into a conflict between ancient forest spirits\, an iron town\
+ , and a wolf-raised girl." - IMDB\n \n"Princess Mononoke is a great achi
+ evement and a wonderful experience\, and one of the best films of the yea
+ r." - Roger Ebert\n \n \n \nFor information on available assistive con
+ tent for WUD Film screenings\, please visit the Assistive Movie Screening
+ s in the Marquee Theater page.  \nVisit our Informed Moviegoing Resourc
+ es page for links to resources that explore film ratings and content aler
+ ts.\nThis event is intended for UW-Madison students\, faculty\, staff\, W
+ isconsin Union members and their guests. Anyone can become a Wisconsin Un
+ ion member.\n\nhttps://union.wisc.edu/events-and-activities/event-calenda
+ r/event/wud-film-presents-princess-mononoke-1997-subbed\n\nSource: WUD Fi
+ lm (The Marquee)
+URL:https://union.wisc.edu/events-and-activities/event-calendar/event/wud-
+ film-presents-princess-mononoke-1997-subbed
+END:VEVENT
+BEGIN:VEVENT
+UID:wud-5141-20270130T2100@union.wisc.edu
+DTSTAMP:20270131T030000Z
+DTSTART:20270131T030000Z
+DTEND:20270131T052300Z
+SUMMARY:Princess Mononoke (1997) [DUBBED SCREENING]
+LOCATION:The Marquee\, Union South
+DESCRIPTION:Japan | 133 min | PG-13 | Dir. Hayao Miyazaki\n \n"After a de
+ adly curse forces him from home\, young warrior Ashitaka journeys west an
+ d is drawn into a conflict between ancient forest spirits\, an iron town\
+ , and a wolf-raised girl." - IMDB\n \n"Princess Mononoke is a great achi
+ evement and a wonderful experience\, and one of the best films of the yea
+ r." - Roger Ebert\n \n \n \nFor information on available assistive con
+ tent for WUD Film screenings\, please visit the Assistive Movie Screening
+ s in the Marquee Theater page.  \nVisit our Informed Moviegoing Resourc
+ es page for links to resources that explore film ratings and content aler
+ ts.\nThis event is intended for UW-Madison students\, faculty\, staff\, W
+ isconsin Union members and their guests. Anyone can become a Wisconsin Un
+ ion member.\n\nhttps://union.wisc.edu/events-and-activities/event-calenda
+ r/event/wud-film-presents-princess-mononoke-1997-dubbed\n\nSource: WUD Fi
+ lm (The Marquee)
+URL:https://union.wisc.edu/events-and-activities/event-calendar/event/wud-
+ film-presents-princess-mononoke-1997-dubbed
 END:VEVENT
 END:VCALENDAR

@@ -8,62 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cinematheque-2814-0-1793926800@cinema.wisc.edu
-DTSTAMP:20261106T010000Z
-DTSTART:20261106T010000Z
-DTEND:20261106T030200Z
-SUMMARY:CLUB KID
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:USA | 2026 | DCP | 122 min.\n\nDirector: Jordan Firstman\n\nCa
- st: Jordan Firstman\, Cara Delevingne\, Diego Calva\n\nA hard-partying Ne
- w York City club promoter sees his whirlwind lifestyle upended by the arr
- ival of the 10-year-old son he never knew he had. (A24 publicity)\n\nhttp
- s://cinema.wisc.edu/events/club-kid/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:cinematheque-2815-0-1794009600@cinema.wisc.edu
-DTSTAMP:20261107T000000Z
-DTSTART:20261107T000000Z
-DTEND:20261107T005800Z
-SUMMARY:LET THERE BE LIGHT
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:USA | 1946 | DCP | 58 min.\n\nDirector: John Huston\n\nSuppres
- sed and unseen for decades\, Huston’s powerful documentary chronicles t
- he rehabilitation of psychologically traumatized World War II veterans\, 
- revealing the human cost of war with uncommon empathy. Presented in conju
- nction with the exhibition Craft/Work: A History of Occupational and Art 
- Therapies\, open in the Ebling Library Historical Reading Room from Septe
- mber 8 through December 17.\n\nhttps://cinema.wisc.edu/events/let-there-b
- e-light/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/let-there-be-light/
-END:VEVENT
-BEGIN:VEVENT
-UID:cinematheque-2816-0-1794014100@cinema.wisc.edu
-DTSTAMP:20261107T011500Z
-DTSTART:20261107T011500Z
-DTEND:20261107T025200Z
-SUMMARY:BRIGHT VICTORY
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:USA | 1951 | 35mm | 97 min.\n\nDirector: Mark Robson\n\nCast: 
- Arthur Kennedy\, James Edwards\, Peggy Dow\n\nAfter he gets blinded by a 
- German sniper’s bullet in 1943\, Sergeant Larry Nevins (Kennedy\, in an
-  Oscar-nominated lead performance) begins the long and painful road to re
- covery. Landing in a military hospital\, Larry pursues a romance with att
- ending nurse Judy (Dow)\, while his casual racism affects his growing fri
- endship with an African-American soldier\, Joe (Edwards). This powerful\,
-  somewhat neglected postwar drama about a veteran’s redemption through 
- courage and love will be screened in an excellent 35mm archival print. Pr
- esented in conjunction with the exhibition Craft/Work: A History of Occup
- ational and Art Therapies\, open in the Ebling Library Historical Reading
-  Room from September 8 through December 17.\n\nhttps://cinema.wisc.edu/ev
- ents/bright-victory/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/bright-victory/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinematheque-2817-0-1794099600@cinema.wisc.edu
 DTSTAMP:20261108T010000Z
 DTSTART:20261108T010000Z
