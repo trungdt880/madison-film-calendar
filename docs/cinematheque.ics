@@ -8,50 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cinematheque-2819-0-1794618000@cinema.wisc.edu
-DTSTAMP:20261114T010000Z
-DTSTART:20261114T010000Z
-DTEND:20261114T032500Z
-SUMMARY:EEGA
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:India | 2012 | DCP | 145 min. | Telugu with English subtitles\
- n\nDirector: S.S. Rajamouli\n\nCast: Sudeep\, Nani\, Samantha Ruth Prabhu
- \n\nNani and Bindhu’s young love is cut short when Nani is ruthlessly m
- urdered by his romantic rival\, Sandeep. But Nani’s devotion to Bindhu 
- proves stronger than death—reincarnated as a common housefly\, Nani see
- ks his revenge. Rajamouli’s wildly entertaining spectacle piles one gon
- zo set-piece on top of another\, and will have you cheering on this cunni
- ng bug like an action hero. Move over\, Brundlefly\, step aside\, Ant-Man
- \, make way for Eega! “Completely insane\, endlessly enjoyable\, and ab
- solutely unique” (Screen Anarchy). (MK)\n\nhttps://cinema.wisc.edu/even
- ts/eega/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/eega/
-END:VEVENT
-BEGIN:VEVENT
-UID:cinematheque-2820-0-1794704400@cinema.wisc.edu
-DTSTAMP:20261115T010000Z
-DTSTART:20261115T010000Z
-DTEND:20261115T040300Z
-SUMMARY:RRR
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:India | 2022 | DCP | 183 min. | Telugu with English subtitles\
- n\nDirector: S.S. Rajamouli\n\nCast: N.T. Rama Rao Jr.\, Ram Charan\, Oli
- via Morris\n\nAfter breaking box office records for Telugu cinema with hi
- s epic Baahubali saga\, writer/director S.S. Rajamouli achieved unprecede
- nted global crossover success with the rollicking RRR. Rajamouli’s film
-  follows Bheem (Rao) and Raju (Charan)\, fictionalized versions of real-l
- ife revolutionaries—and men emerging from different backgrounds during 
- British colonial rule in 1920s India. Their unlikely friendship leads to 
- a powerful alliance in opposition to the regime in this unrivaled fusion 
- of blockbuster excess\, blood-stained brotherhood\, and musical ecstasy. 
- A word-of-mouth sensation in the U.S. upon its release\, RRR won the Best
-  Original Song Oscar for its centerpiece number\, “Naatu Naatu.” (JM)
- \n\nhttps://cinema.wisc.edu/events/rrr/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/rrr/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinematheque-2821-0-1794772800@cinema.wisc.edu
 DTSTAMP:20261115T200000Z
 DTSTART:20261115T200000Z
