@@ -8,51 +8,6 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cinematheque-2821-0-1794772800@cinema.wisc.edu
-DTSTAMP:20261115T200000Z
-DTSTART:20261115T200000Z
-DTEND:20261115T223100Z
-SUMMARY:BAAHUBALI: THE BEGINNING
-LOCATION:UW Cinematheque\, 4070 Vilas Hall\, 821 University Ave\, Madison\
- , WI 53706
-DESCRIPTION:India | 2015 | DCP | 151 min. | Telugu with English subtitles\
- n\nDirector: S.S. Rajamouli\n\nCast: Prabhas\, Rana Daggubati\, Anushka S
- hetty\n\nA larger-than-life saga etched with the force of an ancient myth
- \, Rajamouli’s mammoth sword-and-sandals epic changed the trajectory of
-  Indian cinema. When a dashing young warrior discovers his royal heritage
- \, he sets out to reclaim the throne from the corrupt regime. Boasting ja
- w-dropping battle sequences\, searing melodrama\, and spectacular filmmak
- ing\, the Baahubali films shattered Indian box-office records. Originally
-  released in two parts separated by nearly two years of anticipation (an 
- agonizing wait after The Beginning’s notorious cliffhanger)\, don’t m
- iss this chance to experience the full Baahubali in one glorious binge\, 
- presented with a 20 minute intermission. (MK)\n\nhttps://cinema.wisc.edu/
- events/baahubali-the-beginning/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/baahubali-the-beginning/
-END:VEVENT
-BEGIN:VEVENT
-UID:cinematheque-2971-0-1794783600@cinema.wisc.edu
-DTSTAMP:20261115T230000Z
-DTSTART:20261115T230000Z
-DTEND:20261116T013800Z
-SUMMARY:BAAHUBALI 2: THE CONCLUSION
-LOCATION:UW Cinematheque
-DESCRIPTION:India | 2017 | DCP | 158 min. | Telugu with English subtitles\
- n\nDirector: S.S. Rajamouli\n\nCast: Prabhas\, Rana Daggubati\, Anushka S
- hetty\n\nA larger-than-life saga etched with the force of an ancient myth
- \, Rajamouli’s mammoth sword-and-sandals epic changed the trajectory of
-  Indian cinema. When a dashing young warrior discovers his royal heritage
- \, he sets out to reclaim the throne from the corrupt regime. Boasting ja
- w-dropping battle sequences\, searing melodrama\, and spectacular filmmak
- ing\, the Baahubali films shattered Indian box-office records. Originally
-  released in two parts separated by nearly two years of anticipation (an 
- agonizing wait after The Beginning’s notorious cliffhanger)\, don’t m
- iss this chance to experience the full Baahubali in one glorious binge\, 
- presented with a 20 minute intermission. (MK)\n\nhttps://cinema.wisc.edu/
- events/baahubali-2-the-conclusion/\n\nSource: UW Cinematheque
-URL:https://cinema.wisc.edu/events/baahubali-2-the-conclusion/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinematheque-2822-0-1795136400@cinema.wisc.edu
 DTSTAMP:20261120T010000Z
 DTSTART:20261120T010000Z
